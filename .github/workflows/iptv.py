@@ -614,8 +614,6 @@ def generate_output_files(valid_urls, cctv_channels, province_channels, m3u_file
         f.write("https://icloud.ifanr.pp.ua/温馨提示.mp4\n")
         f.write("#EXTINF:-1 tvg-id=\"禁止蕉绿\" tvg-name=\"禁止蕉绿\" tvg-logo=\"https://logo.ifanr.dedyn.io/tv/禁止蕉绿.png\" group-title=\"🦧温馨提示\",禁止蕉绿\n")
         f.write("https://icloud.ifanr.pp.ua/温馨提示.mp4\n")
-        f.write("#EXTINF:-1 tvg-id=\"Cloudflare TV\" tvg-name=\"Cloudflare TV\" tvg-logo=\"https://logo.ifanr.dedyn.io/tv/CloudflareTV.png\" group-title=\"🦧温馨提示\",Cloudflare TV\n")
-        f.write("https://cloudflare.tv/hls/live.m3u8\n")
         
         for channel_info in deduped_channels:
             channel_id = channel_info['channel'].replace('-', '')
