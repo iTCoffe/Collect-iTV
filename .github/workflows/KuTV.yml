@@ -58,9 +58,6 @@ jobs:
         echo '#EXTINF:-1 tvg-id="禁止蕉绿" tvg-name="禁止蕉绿" tvg-logo="https://logo.ifanr.dedyn.io/tv/禁止蕉绿.png" group-title="🦧温馨提示",禁止蕉绿' >> KuTV.m3u
         echo 'https://icloud.ifanr.pp.ua/温馨提示.mp4' >> KuTV.m3u
 
-        echo '#EXTINF:-1 tvg-id="Cloudflare TV" tvg-name="Cloudflare TV" tvg-logo="https://logo.ifanr.dedyn.io/tv/CloudflareTV.png" group-title="🦧温馨提示",Cloudflare TV' >> KuTV.m3u
-        echo 'https://cloudflare.tv/hls/live.m3u8' >> KuTV.m3u
-
         # 合并央视和非央视源（保持先央视后非央视的顺序）
         cat CCTV.m3u CNTV.m3u >> KuTV.m3u
 
