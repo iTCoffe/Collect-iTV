@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
   schedule:
-    - cron: '43 */2 * * *'
+    - cron: '53 */2 * * *'
 
 env:
   TZ: Asia/Shanghai
